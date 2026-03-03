@@ -1,0 +1,77 @@
+.about {
+
+    .aboutSection {
+        padding-top: 101px;
+        padding-bottom: 101px;
+        h1 {
+            font-size: 60px;
+            border-bottom: 2px solid black;
+            display: inline-block;
+
+        }
+
+        p {
+            font-size: 16px;
+        }
+    }
+
+    .clientHeader {
+        h1 {
+            font-size: 40px;
+            border-bottom: 2px solid black;
+            display: inline-block;
+        }
+    }
+
+    .aboutContent {
+
+        max-width: $home-content-max-width;
+        margin: 92px auto 0 auto;
+        //background-color: bisque;
+        min-height: 200px;
+
+        .clientsQuote {
+        min-height: 150px;
+        width: 670px;
+        //background-color: $footer-background-color;
+        display: flex;
+        justify-content: space-between;
+
+        &:last-child {
+            padding-bottom: 142px;
+        }
+
+        .clientImage {
+            margin-bottom: 37px;
+            height: 150px;
+            width: 260px;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            //background-color: darken($footer-background-color, 10%);
+        }
+
+        .clientInfo {
+            width: 385px;
+            //background-color: lighten($footer-background-color, 20%);
+            height: 100%;
+            position: relative;
+            .clientText {
+                margin-bottom: 50px;
+            }
+
+            .clientName {
+                position: absolute;
+                right: 0;
+                bottom: 0;
+                color: $footer-background-color;
+                font-size: 20px;
+            }
+        }
+    }
+
+
+
+    }
+
+}

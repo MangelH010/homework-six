@@ -1,0 +1,618 @@
+.promo-image-box {
+  width: 236px;
+  height: 304px;
+  background-color: lightgray;
+}
+
+.pageContent {
+  width: 1280px;
+  min-height: 200px;
+  margin: 0 auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-bottom: 16px;
+}
+
+.navAltColor {
+  color: #000000;
+}
+
+footer {
+  height: 100px;
+  width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+footer .footerBox {
+  height: 100%;
+  width: 33.33%;
+  background-color: #79ADDC;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 0 auto;
+}
+footer .footerBox p {
+  font-size: 12px;
+  color: #FFFFFF;
+  padding-top: 20px;
+}
+footer .footerBox .footerImage {
+  height: 38px;
+  width: 92px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+nav {
+  width: 980px;
+  height: 92px;
+  position: relative;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  border-bottom: 2px solid black;
+}
+nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+  width: 87px;
+  color: #000000;
+  border: 2px solid black;
+}
+nav .menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 63%;
+}
+nav .menu a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 15px;
+  padding-right: 15px;
+  border-right: 2px solid #79ADDC;
+}
+
+.home .hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../images/hero.jpg");
+  width: 1280px;
+  height: 500px;
+  margin: 0 auto;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.home .hero .callout h1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 100px 0 26px 0;
+  font-size: 60px;
+}
+.home .hero .callout p {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 100px;
+  margin: 20px 70px;
+  padding-bottom: 80px;
+  font-size: 20px;
+}
+.home .hero .callout .btn {
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  padding: 20px 60.62px;
+  margin: 500px;
+}
+.home .home-content {
+  max-width: 818px;
+  margin: -43px auto 0 auto;
+  min-height: 200px;
+}
+.home .home-content .promos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.home .home-content .promos .promo-image-box {
+  width: 236px;
+  height: 304px;
+  background-color: lightgray;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.home .home-content .promos .promo-image-box h1 {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 30px 0px 20px 0;
+}
+.home .home-content .promos .promo-image-box p {
+  color: white;
+  font-size: 30px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 0 40px 0;
+}
+.home .home-content .promos .promo-image-box .btn {
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  font-size: 15px;
+  margin: 30px 60px;
+  padding: 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.home .home-content .booking-form-holder {
+  margin-top: 30px;
+}
+.home .home-content .booking-form-holder .two-column-text-input {
+  position: relative;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.home .home-content .booking-form-holder .two-column-text-input .cal-icon {
+  position: absolute;
+  font-size: 24px;
+  top: 16px;
+  left: 95%;
+}
+.home .home-content .booking-form-holder .two-column-text-input input {
+  width: 48%;
+  height: 58px;
+  padding: 0 16px;
+  border-color: #79ADDC;
+}
+.home .home-content .booking-form-holder .two-column-text-input .label {
+  display: flex;
+  align-items: center;
+}
+.home .home-content .booking-form-holder .two-column-text-input .boxAdjust input {
+  width: 707px;
+  height: 58px;
+  padding: 0 16px;
+}
+.home .home-content .booking-form-holder .two-column-text-input .miniBox input {
+  width: 103px;
+  height: 58px;
+}
+.home .home-content .booking-form-holder .two-column-text-input .bigBox input {
+  width: 818px;
+  height: 231px;
+}
+.home .home-content .booking-form-holder .two-column-text-input .bigBox .btn {
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  font-size: 15px;
+  margin: 37px 0 100px 0;
+  padding: 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.tourOne {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-01.jpg ");
+}
+
+.tourTwo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-02.jpg");
+}
+
+.tourThree {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-03.jpg");
+}
+
+.tourFour {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-04.jpg");
+}
+
+.tourFive {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-05.jpg");
+}
+
+.tourSix {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-06.jpg");
+}
+
+.tourSeven {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-07.jpg");
+}
+
+.tourEight {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-08.jpg");
+}
+
+.tourNine {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-09.jpg");
+}
+
+.logo {
+  background-image: url("../images/logo/logo-white.png");
+}
+
+.clientOne {
+  background-image: url("../images/about-client-01.jpg");
+}
+
+.clientTwo {
+  background-image: url("../images/about-client-02.jpg");
+}
+
+.toursBannerImage {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tours-header.jpg");
+}
+
+.promoOne {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-01.jpg");
+}
+
+.promoTwo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-02.jpg");
+}
+
+.promoThree {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-03.jpg");
+}
+
+.promoFour {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-04.jpg");
+}
+
+.promoFive {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-05.jpg");
+}
+
+.promoSix {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-06.jpg");
+}
+
+.promoSeven {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-07.jpg");
+}
+
+.promoEight {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-08.jpg");
+}
+
+.promoNine {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-09.jpg");
+}
+
+.israelOne {
+  background-image: url("../images/tour/tour-israel/israel-tour-01.jpg");
+}
+
+.israelTwo {
+  background-image: url("../images/tour/tour-israel/israel-tour-02.jpg");
+}
+
+.israelThree {
+  background-image: url("../images/tour/tour-israel/israel-tour-03.jpg");
+}
+
+.USAOne {
+  background-image: url("../images/tour/tour-usa/usa-tour-01.jpg");
+}
+
+.USATwo {
+  background-image: url("../images/tour/tour-usa/usa-tour-02.jpg");
+}
+
+.USAThree {
+  background-image: url("../images/tour/tour-usa/usa-tour-03.jpg");
+}
+
+.australiaOne {
+  background-image: url("../images/tour/tour-aus/aus-tour-01.jpg");
+}
+
+.australiaTwo {
+  background-image: url("../images/tour/tour-aus/aus-tour-02.jpg");
+}
+
+.australiaThree {
+  background-image: url("../images/tour/tour-aus/aus-tour-03.jpg");
+}
+
+.newOne {
+  background-image: url("../images/tour/tour-nz/nz-tour-01.jpg");
+}
+
+.newTwo {
+  background-image: url("../images/tour/tour-nz/nz-tour-02.jpg");
+}
+
+.newThree {
+  background-image: url("../images/tour/tour-nz/nz-tour-03.jpg");
+}
+
+.franceOne {
+  background-image: url("../images/tour/tour-france/france-tour-01.jpg");
+}
+
+.franceTwo {
+  background-image: url("../images/tour/tour-france/france-tour-02.jpg");
+}
+
+.franceThree {
+  background-image: url("../images/tour/tour-france/france-tour-03.jpg");
+}
+
+.egyptOne {
+  background-image: url("../images/tour/tour-egypt/egypt-tour-01.jpg");
+}
+
+.egyptTwo {
+  background-image: url("../images/tour/tour-egypt/egypt-tour-02.jpg");
+}
+
+.egyptThree {
+  background-image: url("../images/tour/tour-egypt/egypt-tour-03.jpg");
+}
+
+.japanOne {
+  background-image: url("../images/tour/tour-japan/japan-tour-01.jpg");
+}
+
+.japanTwo {
+  background-image: url("../images/tour/tour-japan/japan-tour-02.jpg");
+}
+
+.japanThree {
+  background-image: url("../images/tour/tour-japan/japan-tour-03.jpg");
+}
+
+.canadaOne {
+  background-image: url("../images/tour/tour-canada/canada-tour-01.jpg");
+}
+
+.canadaTwo {
+  background-image: url("../images/tour/tour-canada/canada-tour-02.jpg");
+}
+
+.canadaThree {
+  background-image: url("../images/tour/tour-canada/canada-tour-03.jpg");
+}
+
+.uaeOne {
+  background-image: url("../images/tour/tour-uae/uae-tour-01.jpg");
+}
+
+.uaeTwo {
+  background-image: url("../images/tour/tour-uae/uae-tour-02.jpg");
+}
+
+.uaeThree {
+  background-image: url("../images/tour/tour-uae/uae-tour-03.jpg");
+}
+
+.about .aboutSection {
+  padding-top: 101px;
+  padding-bottom: 101px;
+}
+.about .aboutSection h1 {
+  font-size: 60px;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+.about .aboutSection p {
+  font-size: 16px;
+}
+.about .clientHeader h1 {
+  font-size: 40px;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+.about .aboutContent {
+  max-width: 818px;
+  margin: 92px auto 0 auto;
+  min-height: 200px;
+}
+.about .aboutContent .clientsQuote {
+  min-height: 150px;
+  width: 670px;
+  display: flex;
+  justify-content: space-between;
+}
+.about .aboutContent .clientsQuote:last-child {
+  padding-bottom: 142px;
+}
+.about .aboutContent .clientsQuote .clientImage {
+  margin-bottom: 37px;
+  height: 150px;
+  width: 260px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.about .aboutContent .clientsQuote .clientInfo {
+  width: 385px;
+  height: 100%;
+  position: relative;
+}
+.about .aboutContent .clientsQuote .clientInfo .clientText {
+  margin-bottom: 50px;
+}
+.about .aboutContent .clientsQuote .clientInfo .clientName {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  color: #79ADDC;
+  font-size: 20px;
+}
+
+.toursBanner {
+  min-height: 200px;
+  width: 76%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 50px auto 100px;
+}
+.toursBanner h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 63px;
+  font-size: 60px;
+  letter-spacing: 6px;
+  color: #FFFFFF;
+  font-family: proximaCondensed;
+}
+.toursBanner h2 {
+  padding: 30px 0 0 30px;
+  font-size: 80px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  font-family: proximaCondensed;
+}
+.toursBanner p {
+  text-align: right;
+  margin: 238px 180px 0 0;
+  font-size: 30px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  font-family: proximaCondensed;
+}
+
+.toursContainer {
+  height: 304px;
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: -50px auto 100px;
+}
+
+.promo-image-box {
+  margin: 0 auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #FFFFFF;
+}
+.promo-image-box h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 47px auto 0;
+  font-size: 55px;
+  font-family: proximaCondensed;
+}
+.promo-image-box p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 30px;
+  font-family: proximaCondensed;
+}
+.promo-image-box .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 56px auto 0;
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  height: 40px;
+  width: 65%;
+  border-radius: 20px;
+}
+
+.textContainer {
+  min-height: 200px;
+  width: 60%;
+  margin: -25px auto 80px;
+}
+.textContainer h1 {
+  font-size: 60px;
+  letter-spacing: 6px;
+  font-family: proximaCondensed;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+
+.buttonContainer {
+  margin: 0 auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #FFFFFF;
+}
+.buttonContainer .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 56px auto 112px;
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  height: 40px;
+  width: 12%;
+  border-radius: 20px;
+}
+
+@font-face {
+  font-family: "proximaCondensed";
+  src: url("../css/fonts/ProximaNovaExtraCondensed.ttf");
+}
+@font-face {
+  font-family: "proximaRegular";
+  src: url("../css/fonts/Proxima_Nova_Reg.ttf");
+}
+@font-face {
+  font-family: "proximaThin";
+  src: url("../css/fonts/Proxima-Nova-Thin.otf");
+}
+@font-face {
+  font-family: "proximaEx";
+  src: url("../css/fonts/Proxima-Nova-ExCn-Reg.otf");
+}

@@ -1,0 +1,54 @@
+
+
+    nav {
+        width: $nav-content-max-width;
+        height: $nav-height;
+        //background-color: aqua;
+        //this is for the nav to scrool make sure you put margin-top -92px on the home section
+        //position: relative;
+        //margin: 0 auto;
+
+        //this is for a nav that stays at the top of the page, make sure to remove the margin top -92px on the home section
+        position: relative;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 99;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-decoration: none;
+        border-bottom: 2px solid black;
+        
+
+
+        .logo {
+        font-size: 24px;
+        font-weight: bold;
+        width: 87px;
+        color: $site-black-text;
+        border: 2px solid black;
+        //background-color: red;
+    }
+
+        .menu {
+
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            //background-color: white;
+            width: 63%;
+            
+
+            a {
+                text-decoration: none;
+                color: $site-black-text;
+                font-size: 15px;
+                padding-right: 15px;
+                border-right: 2px solid $footer-background-color;
+                
+            }
+        }
+
+
+    }
